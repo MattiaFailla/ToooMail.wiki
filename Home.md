@@ -19,7 +19,9 @@ You will then need the following things to be able to start everything correctly
 Personally I use PyCharm because it hase a lighter venv management, in any case now you will have to install all the necessary packages.
 Open a console, enter in your venv (if you prefer) and run the following command:
 
-`pip3 install -r requirements.txt && cd ui/ && yarn i`
+`pip3 install -r requirements.txt` 
+`cd ui/`
+`yarn i`
 
 Nice, now you have installed all required packages and you should be able to start the application. Open a new console and go inside the UI folder.
 
